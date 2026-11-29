@@ -1,36 +1,27 @@
 {
- "ts": 1795901149544,
- "checked": "2026-11-28T21:25:49Z",
+ "ts": 1795919583188,
+ "checked": "2026-11-29T02:33:03Z",
  "game": {
-  "gamePk": 851481,
-  "status": "In Progress",
-  "abstract": "Live",
-  "away": "Aguilas Cibaenas",
+  "gamePk": 851480,
+  "status": "Scheduled",
+  "abstract": "Preview",
+  "away": "Tigres del Licey",
   "home": "Leones del Escogido",
-  "startTime": "2026-11-28T20:00:00Z"
+  "startTime": "2026-11-29T21:00:00Z"
  },
- "live": true,
- "source": {
-  "channelId": "UCF8EeDFLnGcD5-SRFS4Eyiw",
-  "channelName": "La Cueva Roja · Abriendo Sports",
-  "videoId": "z13ws0cRI8M",
-  "isLive": true,
-  "title": "ÁGUILAS CIBAEÑAS VS LEONES DEL ESCOGIDO - 28 NOVIEMBRE - TEMPORADA 2026-2027 / LA CUEVA ROJA",
-  "author": "Abriendo Sports"
- },
+ "live": false,
+ "source": null,
  "alternates": [],
  "laya": {
-  "momento": 69,
+  "modo": "pre",
   "proyeccion": {
    "choice": "derrota",
    "probabilities": {
-    "victoria": 0.1159,
-    "candela": 0.0201,
-    "derrota": 0.8641
-   },
-   "confidence": 0.5864
-  },
-  "modo": "live"
+    "victoria": 0.0317,
+    "candela": 0.1568,
+    "derrota": 0.8115
+   }
+  }
  },
  "posiciones": [
   {
@@ -39,48 +30,48 @@
    "jj": 32,
    "g": 19,
    "p": 13,
-   "gb": "-3.0",
+   "gb": "-2.5",
    "racha": "L1",
    "me": false
   },
   {
    "id": 672,
    "nombre": "Tigres",
-   "jj": 32,
+   "jj": 33,
    "g": 19,
-   "p": 13,
-   "gb": "-3.0",
-   "racha": "W1",
+   "p": 14,
+   "gb": "-2.0",
+   "racha": "L1",
    "me": false
   },
   {
    "id": 671,
    "nombre": "Leones",
-   "jj": 32,
+   "jj": 33,
    "g": 18,
-   "p": 14,
-   "gb": "-2.0",
-   "racha": "W1",
+   "p": 15,
+   "gb": "-1.0",
+   "racha": "L1",
    "me": true
   },
   {
    "id": 670,
    "nombre": "Gigantes",
-   "jj": 32,
-   "g": 16,
+   "jj": 33,
+   "g": 17,
    "p": 16,
    "gb": "-",
-   "racha": "L1",
+   "racha": "W1",
    "me": false
   },
   {
    "id": 667,
    "nombre": "Aguilas",
-   "jj": 32,
-   "g": 12,
+   "jj": 33,
+   "g": 13,
    "p": 20,
    "gb": "4.0",
-   "racha": "L1",
+   "racha": "W1",
    "me": false
   },
   {
@@ -89,7 +80,7 @@
    "jj": 32,
    "g": 12,
    "p": 20,
-   "gb": "4.0",
+   "gb": "4.5",
    "racha": "W1",
    "me": false
   }
