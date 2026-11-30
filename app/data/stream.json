@@ -1,14 +1,7 @@
 {
- "ts": 1795979968920,
- "checked": "2026-11-29T19:19:28Z",
- "game": {
-  "gamePk": 851480,
-  "status": "Scheduled",
-  "abstract": "Preview",
-  "away": "Tigres del Licey",
-  "home": "Leones del Escogido",
-  "startTime": "2026-11-29T21:00:00Z"
- },
+ "ts": 1796002413872,
+ "checked": "2026-11-30T01:33:33Z",
+ "game": null,
  "live": false,
  "source": null,
  "alternates": [],
@@ -17,9 +10,9 @@
   "proyeccion": {
    "choice": "derrota",
    "probabilities": {
-    "victoria": 0.0317,
-    "candela": 0.1568,
-    "derrota": 0.8115
+    "victoria": 0.0992,
+    "candela": 0.0391,
+    "derrota": 0.8617
    }
   }
  },
@@ -27,61 +20,61 @@
   {
    "id": 669,
    "nombre": "Estrellas",
-   "jj": 33,
-   "g": 19,
+   "jj": 34,
+   "g": 20,
    "p": 14,
-   "gb": "-2.0",
-   "racha": "L2",
+   "gb": "-3.0",
+   "racha": "W1",
    "me": false
   },
   {
    "id": 672,
    "nombre": "Tigres",
-   "jj": 33,
+   "jj": 34,
    "g": 19,
-   "p": 14,
+   "p": 15,
    "gb": "-2.0",
-   "racha": "L1",
+   "racha": "L2",
    "me": false
   },
   {
    "id": 671,
    "nombre": "Leones",
-   "jj": 33,
-   "g": 18,
+   "jj": 34,
+   "g": 19,
    "p": 15,
-   "gb": "-1.0",
-   "racha": "L1",
+   "gb": "-2.0",
+   "racha": "W1",
    "me": true
   },
   {
    "id": 670,
    "nombre": "Gigantes",
-   "jj": 33,
+   "jj": 34,
    "g": 17,
-   "p": 16,
+   "p": 17,
    "gb": "-",
-   "racha": "W1",
+   "racha": "L1",
    "me": false
   },
   {
    "id": 667,
    "nombre": "Aguilas",
-   "jj": 33,
-   "g": 13,
+   "jj": 34,
+   "g": 14,
    "p": 20,
-   "gb": "4.0",
-   "racha": "W1",
+   "gb": "3.0",
+   "racha": "W2",
    "me": false
   },
   {
    "id": 668,
    "nombre": "Toros",
-   "jj": 33,
+   "jj": 34,
    "g": 13,
-   "p": 20,
+   "p": 21,
    "gb": "4.0",
-   "racha": "W2",
+   "racha": "L1",
    "me": false
   }
  ]
