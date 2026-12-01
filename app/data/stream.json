@@ -1,7 +1,14 @@
 {
- "ts": 1796082328758,
- "checked": "2026-11-30T23:45:28Z",
- "game": null,
+ "ts": 1796127745466,
+ "checked": "2026-12-01T12:22:25Z",
+ "game": {
+  "gamePk": 851425,
+  "status": "Scheduled",
+  "abstract": "Preview",
+  "away": "Leones del Escogido",
+  "home": "Toros del Este",
+  "startTime": "2026-12-01T23:30:00Z"
+ },
  "live": false,
  "source": null,
  "alternates": [],
