@@ -1,13 +1,13 @@
 {
- "ts": 1796209833796,
- "checked": "2026-12-02T11:10:33Z",
+ "ts": 1796304784917,
+ "checked": "2026-12-03T13:33:04Z",
  "game": {
-  "gamePk": 851479,
+  "gamePk": 851531,
   "status": "Scheduled",
   "abstract": "Preview",
-  "away": "Gigantes del Cibao",
-  "home": "Leones del Escogido",
-  "startTime": "2026-12-02T23:15:00Z"
+  "away": "Leones del Escogido",
+  "home": "Estrellas Orientales",
+  "startTime": "2026-12-03T23:30:00Z"
  },
  "live": false,
  "source": null,
@@ -17,9 +17,9 @@
   "proyeccion": {
    "choice": "derrota",
    "probabilities": {
-    "victoria": 0.043,
-    "candela": 0.2889,
-    "derrota": 0.6681
+    "victoria": 0.128,
+    "candela": 0.1059,
+    "derrota": 0.7661
    }
   }
  },
@@ -27,61 +27,61 @@
   {
    "id": 669,
    "nombre": "Estrellas",
-   "jj": 35,
+   "jj": 36,
    "g": 21,
-   "p": 14,
+   "p": 15,
    "gb": "-3.0",
-   "racha": "W2",
+   "racha": "L1",
    "me": false
   },
   {
    "id": 672,
    "nombre": "Tigres",
-   "jj": 35,
-   "g": 19,
+   "jj": 36,
+   "g": 20,
    "p": 16,
-   "gb": "-1.0",
-   "racha": "L3",
+   "gb": "-2.0",
+   "racha": "W1",
    "me": false
   },
   {
    "id": 671,
    "nombre": "Leones",
-   "jj": 35,
-   "g": 19,
+   "jj": 36,
+   "g": 20,
    "p": 16,
-   "gb": "-1.0",
-   "racha": "L1",
+   "gb": "-2.0",
+   "racha": "W1",
    "me": true
   },
   {
    "id": 670,
    "nombre": "Gigantes",
-   "jj": 35,
+   "jj": 36,
    "g": 18,
-   "p": 17,
+   "p": 18,
    "gb": "-",
-   "racha": "W1",
+   "racha": "L1",
    "me": false
   },
   {
    "id": 667,
    "nombre": "Aguilas",
-   "jj": 35,
-   "g": 14,
+   "jj": 36,
+   "g": 15,
    "p": 21,
-   "gb": "4.0",
-   "racha": "L1",
+   "gb": "3.0",
+   "racha": "W1",
    "me": false
   },
   {
    "id": 668,
    "nombre": "Toros",
-   "jj": 35,
+   "jj": 36,
    "g": 14,
-   "p": 21,
+   "p": 22,
    "gb": "4.0",
-   "racha": "W1",
+   "racha": "L1",
    "me": false
   }
  ]
