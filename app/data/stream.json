@@ -1,13 +1,13 @@
 {
- "ts": 1796738874138,
- "checked": "2026-12-08T14:07:54Z",
+ "ts": 1796777229983,
+ "checked": "2026-12-09T00:47:09Z",
  "game": {
-  "gamePk": 851529,
+  "gamePk": 851468,
   "status": "Scheduled",
   "abstract": "Preview",
-  "away": "Leones del Escogido",
-  "home": "Estrellas Orientales",
-  "startTime": "2026-12-08T23:30:00Z"
+  "away": "Estrellas Orientales",
+  "home": "Leones del Escogido",
+  "startTime": "2026-12-09T23:15:00Z"
  },
  "live": false,
  "source": null,
@@ -17,9 +17,9 @@
   "proyeccion": {
    "choice": "derrota",
    "probabilities": {
-    "victoria": 0.1284,
-    "candela": 0.1372,
-    "derrota": 0.7344
+    "victoria": 0.2527,
+    "candela": 0.223,
+    "derrota": 0.5243
    }
   }
  },
