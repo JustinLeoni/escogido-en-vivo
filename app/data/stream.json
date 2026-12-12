@@ -1,13 +1,13 @@
 {
- "ts": 1796982130213,
- "checked": "2026-12-11T09:42:10Z",
+ "ts": 1797044095249,
+ "checked": "2026-12-12T02:54:55Z",
  "game": {
-  "gamePk": 851427,
+  "gamePk": 851467,
   "status": "Scheduled",
   "abstract": "Preview",
-  "away": "Leones del Escogido",
-  "home": "Toros del Este",
-  "startTime": "2026-12-11T23:30:00Z"
+  "away": "Tigres del Licey",
+  "home": "Leones del Escogido",
+  "startTime": "2026-12-12T20:00:00Z"
  },
  "live": false,
  "source": null,
@@ -17,9 +17,9 @@
   "proyeccion": {
    "choice": "derrota",
    "probabilities": {
-    "victoria": 0.0091,
-    "candela": 0.0333,
-    "derrota": 0.9576
+    "victoria": 0.0216,
+    "candela": 0.102,
+    "derrota": 0.8763
    }
   }
  },
@@ -27,11 +27,11 @@
   {
    "id": 669,
    "nombre": "Estrellas",
-   "jj": 40,
-   "g": 24,
+   "jj": 41,
+   "g": 25,
    "p": 16,
-   "gb": "-4.0",
-   "racha": "W2",
+   "gb": "-5.0",
+   "racha": "W3",
    "me": false
   },
   {
@@ -40,7 +40,7 @@
    "jj": 40,
    "g": 22,
    "p": 18,
-   "gb": "-2.0",
+   "gb": "-2.5",
    "racha": "L1",
    "me": false
   },
@@ -50,18 +50,18 @@
    "jj": 40,
    "g": 21,
    "p": 19,
-   "gb": "-1.0",
+   "gb": "-1.5",
    "racha": "L2",
    "me": true
   },
   {
    "id": 670,
    "nombre": "Gigantes",
-   "jj": 40,
+   "jj": 41,
    "g": 20,
-   "p": 20,
+   "p": 21,
    "gb": "-",
-   "racha": "W1",
+   "racha": "L1",
    "me": false
   },
   {
@@ -70,7 +70,7 @@
    "jj": 40,
    "g": 18,
    "p": 22,
-   "gb": "2.0",
+   "gb": "1.5",
    "racha": "W1",
    "me": false
   },
@@ -80,7 +80,7 @@
    "jj": 40,
    "g": 15,
    "p": 25,
-   "gb": "5.0",
+   "gb": "4.5",
    "racha": "L1",
    "me": false
   }
