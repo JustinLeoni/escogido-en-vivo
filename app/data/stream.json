@@ -1,6 +1,6 @@
 {
- "ts": 1797044095249,
- "checked": "2026-12-12T02:54:55Z",
+ "ts": 1797098191260,
+ "checked": "2026-12-12T17:56:31Z",
  "game": {
   "gamePk": 851467,
   "status": "Scheduled",
@@ -17,9 +17,9 @@
   "proyeccion": {
    "choice": "derrota",
    "probabilities": {
-    "victoria": 0.0216,
-    "candela": 0.102,
-    "derrota": 0.8763
+    "victoria": 0.2499,
+    "candela": 0.1084,
+    "derrota": 0.6417
    }
   }
  },
@@ -37,21 +37,21 @@
   {
    "id": 672,
    "nombre": "Tigres",
-   "jj": 40,
+   "jj": 41,
    "g": 22,
-   "p": 18,
-   "gb": "-2.5",
-   "racha": "L1",
+   "p": 19,
+   "gb": "-2.0",
+   "racha": "L2",
    "me": false
   },
   {
    "id": 671,
    "nombre": "Leones",
-   "jj": 40,
-   "g": 21,
+   "jj": 41,
+   "g": 22,
    "p": 19,
-   "gb": "-1.5",
-   "racha": "L2",
+   "gb": "-2.0",
+   "racha": "W1",
    "me": true
   },
   {
@@ -67,21 +67,21 @@
   {
    "id": 667,
    "nombre": "Aguilas",
-   "jj": 40,
-   "g": 18,
+   "jj": 41,
+   "g": 19,
    "p": 22,
-   "gb": "1.5",
-   "racha": "W1",
+   "gb": "1.0",
+   "racha": "W2",
    "me": false
   },
   {
    "id": 668,
    "nombre": "Toros",
-   "jj": 40,
+   "jj": 41,
    "g": 15,
-   "p": 25,
-   "gb": "4.5",
-   "racha": "L1",
+   "p": 26,
+   "gb": "5.0",
+   "racha": "L2",
    "me": false
   }
  ]
