@@ -1,27 +1,36 @@
 {
- "ts": 1797146846016,
- "checked": "2026-12-13T07:27:26Z",
+ "ts": 1797203027514,
+ "checked": "2026-12-13T23:03:47Z",
  "game": {
   "gamePk": 851466,
-  "status": "Scheduled",
-  "abstract": "Preview",
+  "status": "In Progress",
+  "abstract": "Live",
   "away": "Toros del Este",
   "home": "Leones del Escogido",
   "startTime": "2026-12-13T21:00:00Z"
  },
- "live": false,
- "source": null,
+ "live": true,
+ "source": {
+  "channelId": "UCF8EeDFLnGcD5-SRFS4Eyiw",
+  "channelName": "La Cueva Roja · Abriendo Sports",
+  "videoId": "1fpiS90Agrk",
+  "isLive": true,
+  "title": "TOROS DEL ESTE VS LEONES DEL ESCOGIDO - 13 DICIEMBRE - TEMPORADA 2026-2027 / LA CUEVA ROJA",
+  "author": "Abriendo Sports"
+ },
  "alternates": [],
  "laya": {
-  "modo": "pre",
+  "momento": 64,
   "proyeccion": {
    "choice": "derrota",
    "probabilities": {
-    "victoria": 0.3104,
-    "candela": 0.1158,
-    "derrota": 0.5738
-   }
-  }
+    "victoria": 0.0743,
+    "candela": 0.0145,
+    "derrota": 0.9112
+   },
+   "confidence": 0.6912
+  },
+  "modo": "live"
  },
  "posiciones": [
   {
