@@ -1,7 +1,14 @@
 {
- "ts": 1797245323329,
- "checked": "2026-12-14T10:48:43Z",
- "game": null,
+ "ts": 1797323268010,
+ "checked": "2026-12-15T08:27:48Z",
+ "game": {
+  "gamePk": 851472,
+  "status": "Scheduled",
+  "abstract": "Preview",
+  "away": "Gigantes del Cibao",
+  "home": "Leones del Escogido",
+  "startTime": "2026-12-15T23:15:00Z"
+ },
  "live": false,
  "source": null,
  "alternates": [],
