@@ -1,25 +1,32 @@
 {
- "ts": 1797627705387,
- "checked": "2026-12-18T21:01:45Z",
+ "ts": 1797639808037,
+ "checked": "2026-12-19T00:23:28Z",
  "game": {
-  "gamePk": 851471,
+  "gamePk": 851470,
   "status": "Scheduled",
   "abstract": "Preview",
-  "away": "Estrellas Orientales",
+  "away": "Tigres del Licey",
   "home": "Leones del Escogido",
-  "startTime": "2026-12-18T23:15:00Z"
+  "startTime": "2026-12-19T23:00:00Z"
  },
- "live": false,
- "source": null,
+ "live": true,
+ "source": {
+  "channelId": "UCF8EeDFLnGcD5-SRFS4Eyiw",
+  "channelName": "La Cueva Roja · Abriendo Sports",
+  "videoId": "WFKlbUnHlrE",
+  "isLive": true,
+  "title": "ESTRELLAS ORIENTALES VS LEONES DEL ESCOGIDO - 18 DICIEMBRE - TEMPORADA 2026-2027 / LA CUEVA ROJA",
+  "author": "Abriendo Sports"
+ },
  "alternates": [],
  "laya": {
   "modo": "pre",
   "proyeccion": {
    "choice": "derrota",
    "probabilities": {
-    "victoria": 0.0558,
-    "candela": 0.2334,
-    "derrota": 0.7108
+    "victoria": 0.0349,
+    "candela": 0.1375,
+    "derrota": 0.8275
    }
   }
  },
