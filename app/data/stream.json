@@ -1,25 +1,32 @@
 {
- "ts": 1797719795041,
- "checked": "2026-12-19T22:36:35Z",
+ "ts": 1797730188383,
+ "checked": "2026-12-20T01:29:48Z",
  "game": {
-  "gamePk": 851470,
-  "status": "Pre-Game",
+  "gamePk": 851469,
+  "status": "Scheduled",
   "abstract": "Preview",
-  "away": "Tigres del Licey",
+  "away": "Aguilas Cibaenas",
   "home": "Leones del Escogido",
-  "startTime": "2026-12-19T23:00:00Z"
+  "startTime": "2026-12-20T21:00:00Z"
  },
- "live": false,
- "source": null,
+ "live": true,
+ "source": {
+  "channelId": "UCF8EeDFLnGcD5-SRFS4Eyiw",
+  "channelName": "La Cueva Roja · Abriendo Sports",
+  "videoId": "7P8RNRf9tak",
+  "isLive": true,
+  "title": "TIGRES DEL LICEY VS LEONES DEL ESCOGIDO - 19 DICIEMBRE - TEMPORADA 2026-2027 / LA CUEVA ROJA",
+  "author": "Abriendo Sports"
+ },
  "alternates": [],
  "laya": {
   "modo": "pre",
   "proyeccion": {
    "choice": "derrota",
    "probabilities": {
-    "victoria": 0.2705,
-    "candela": 0.0993,
-    "derrota": 0.6302
+    "victoria": 0.214,
+    "candela": 0.16,
+    "derrota": 0.626
    }
   }
  },
