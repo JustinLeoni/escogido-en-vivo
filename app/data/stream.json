@@ -1,6 +1,6 @@
 {
- "ts": 1797730188383,
- "checked": "2026-12-20T01:29:48Z",
+ "ts": 1797750114643,
+ "checked": "2026-12-20T07:01:54Z",
  "game": {
   "gamePk": 851469,
   "status": "Scheduled",
@@ -9,24 +9,17 @@
   "home": "Leones del Escogido",
   "startTime": "2026-12-20T21:00:00Z"
  },
- "live": true,
- "source": {
-  "channelId": "UCF8EeDFLnGcD5-SRFS4Eyiw",
-  "channelName": "La Cueva Roja · Abriendo Sports",
-  "videoId": "7P8RNRf9tak",
-  "isLive": true,
-  "title": "TIGRES DEL LICEY VS LEONES DEL ESCOGIDO - 19 DICIEMBRE - TEMPORADA 2026-2027 / LA CUEVA ROJA",
-  "author": "Abriendo Sports"
- },
+ "live": false,
+ "source": null,
  "alternates": [],
  "laya": {
   "modo": "pre",
   "proyeccion": {
    "choice": "derrota",
    "probabilities": {
-    "victoria": 0.214,
-    "candela": 0.16,
-    "derrota": 0.626
+    "victoria": 0.1526,
+    "candela": 0.2281,
+    "derrota": 0.6194
    }
   }
  },
