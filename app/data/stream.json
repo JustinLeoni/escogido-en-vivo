@@ -1,10 +1,10 @@
 {
- "ts": 1797962607027,
- "checked": "2026-12-22T18:03:27Z",
+ "ts": 1797981181870,
+ "checked": "2026-12-22T23:13:01Z",
  "game": {
   "gamePk": 851441,
-  "status": "Scheduled",
-  "abstract": "Preview",
+  "status": "Warmup",
+  "abstract": "Live",
   "away": "Leones del Escogido",
   "home": "Tigres del Licey",
   "startTime": "2026-12-22T23:15:00Z"
@@ -13,15 +13,17 @@
  "source": null,
  "alternates": [],
  "laya": {
-  "modo": "pre",
+  "momento": 54,
   "proyeccion": {
-   "choice": "derrota",
+   "choice": "victoria",
    "probabilities": {
-    "victoria": 0.1377,
-    "candela": 0.0456,
-    "derrota": 0.8167
-   }
-  }
+    "victoria": 0.5683,
+    "candela": 0.0121,
+    "derrota": 0.4196
+   },
+   "confidence": 0.3274
+  },
+  "modo": "live"
  },
  "posiciones": [
   {
