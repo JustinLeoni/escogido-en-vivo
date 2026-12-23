@@ -1,6 +1,6 @@
 {
- "ts": 1797996223157,
- "checked": "2026-12-23T03:23:43Z",
+ "ts": 1798022753203,
+ "checked": "2026-12-23T10:45:53Z",
  "game": null,
  "live": false,
  "source": null,
@@ -10,9 +10,9 @@
   "proyeccion": {
    "choice": "derrota",
    "probabilities": {
-    "victoria": 0.0092,
-    "candela": 0.0117,
-    "derrota": 0.9791
+    "victoria": 0.0494,
+    "candela": 0.1056,
+    "derrota": 0.845
    }
   }
  },
