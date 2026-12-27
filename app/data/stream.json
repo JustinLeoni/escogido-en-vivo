@@ -1,7 +1,14 @@
 {
- "ts": 1798326366295,
- "checked": "2026-12-26T23:06:06Z",
- "game": null,
+ "ts": 1798339166494,
+ "checked": "2026-12-27T02:39:26Z",
+ "game": {
+  "gamePk": 876312,
+  "status": "Scheduled",
+  "abstract": "Preview",
+  "away": "Leones del Escogido",
+  "home": "Tigres del Licey",
+  "startTime": "2026-12-27T21:00:00Z"
+ },
  "live": false,
  "source": null,
  "alternates": [],
