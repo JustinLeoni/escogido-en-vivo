@@ -1,29 +1,27 @@
 {
- "ts": 1798405604956,
- "checked": "2026-12-27T21:06:44Z",
+ "ts": 1798420460980,
+ "checked": "2026-12-28T01:14:20Z",
  "game": {
-  "gamePk": 876312,
-  "status": "In Progress",
-  "abstract": "Live",
-  "away": "Leones del Escogido",
-  "home": "Tigres del Licey",
-  "startTime": "2026-12-27T21:00:00Z"
+  "gamePk": 876320,
+  "status": "Scheduled",
+  "abstract": "Preview",
+  "away": "Estrellas Orientales",
+  "home": "Leones del Escogido",
+  "startTime": "2026-12-28T23:15:00Z"
  },
  "live": false,
  "source": null,
  "alternates": [],
  "laya": {
-  "momento": 53,
+  "modo": "pre",
   "proyeccion": {
    "choice": "derrota",
    "probabilities": {
-    "victoria": 0.1371,
-    "candela": 0.0134,
-    "derrota": 0.8495
-   },
-   "confidence": 0.5735
-  },
-  "modo": "live"
+    "victoria": 0.3947,
+    "candela": 0.0933,
+    "derrota": 0.512
+   }
+  }
  },
  "posiciones": [
   {
