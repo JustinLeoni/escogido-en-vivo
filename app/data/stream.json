@@ -1,27 +1,36 @@
 {
- "ts": 1798567578870,
- "checked": "2026-12-29T18:06:18Z",
+ "ts": 1798587850418,
+ "checked": "2026-12-29T23:44:10Z",
  "game": {
   "gamePk": 876318,
-  "status": "Scheduled",
-  "abstract": "Preview",
+  "status": "In Progress",
+  "abstract": "Live",
   "away": "Aguilas Cibaenas",
   "home": "Leones del Escogido",
   "startTime": "2026-12-29T23:15:00Z"
  },
- "live": false,
- "source": null,
+ "live": true,
+ "source": {
+  "channelId": "UCF8EeDFLnGcD5-SRFS4Eyiw",
+  "channelName": "La Cueva Roja · Abriendo Sports",
+  "videoId": "TusFFAka7To",
+  "isLive": true,
+  "title": "ÁGUILAS CIBAEÑAS VS LEONES DEL ESCOGIDO - 29 DICIEMBRE - TEMPORADA 2026-2027 / LA CUEVA ROJA",
+  "author": "Abriendo Sports"
+ },
  "alternates": [],
  "laya": {
-  "modo": "pre",
+  "momento": 59,
   "proyeccion": {
-   "choice": "derrota",
+   "choice": "victoria",
    "probabilities": {
-    "victoria": 0.1816,
-    "candela": 0.1521,
-    "derrota": 0.6662
-   }
-  }
+    "victoria": 0.694,
+    "candela": 0.0358,
+    "derrota": 0.2702
+   },
+   "confidence": 0.3389
+  },
+  "modo": "live"
  },
  "posiciones": [
   {
