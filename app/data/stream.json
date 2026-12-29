@@ -1,6 +1,6 @@
 {
- "ts": 1798511768682,
- "checked": "2026-12-29T02:36:08Z",
+ "ts": 1798538780292,
+ "checked": "2026-12-29T10:06:20Z",
  "game": {
   "gamePk": 876318,
   "status": "Scheduled",
@@ -9,24 +9,17 @@
   "home": "Leones del Escogido",
   "startTime": "2026-12-29T23:15:00Z"
  },
- "live": true,
- "source": {
-  "channelId": "UCF8EeDFLnGcD5-SRFS4Eyiw",
-  "channelName": "La Cueva Roja · Abriendo Sports",
-  "videoId": "xSH4Uv9iU3Y",
-  "isLive": true,
-  "title": "ESTRELLAS ORIENTALES VS LEONES DEL ESCOGIDO - 28 DICIEMBRE - TEMPORADA 2026-2027 / LA CUEVA ROJA",
-  "author": "Abriendo Sports"
- },
+ "live": false,
+ "source": null,
  "alternates": [],
  "laya": {
   "modo": "pre",
   "proyeccion": {
    "choice": "derrota",
    "probabilities": {
-    "victoria": 0.2551,
-    "candela": 0.121,
-    "derrota": 0.6239
+    "victoria": 0.1816,
+    "candela": 0.1521,
+    "derrota": 0.6662
    }
   }
  },
