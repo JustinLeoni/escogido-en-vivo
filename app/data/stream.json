@@ -1,14 +1,7 @@
 {
- "ts": 1798656338434,
- "checked": "2026-12-30T18:45:38Z",
- "game": {
-  "gamePk": 876315,
-  "status": "Scheduled",
-  "abstract": "Preview",
-  "away": "Leones del Escogido",
-  "home": "Aguilas Cibaenas",
-  "startTime": "2026-12-30T23:30:00Z"
- },
+ "ts": 1798675932707,
+ "checked": "2026-12-31T00:12:12Z",
+ "game": null,
  "live": false,
  "source": null,
  "alternates": [],
@@ -17,9 +10,9 @@
   "proyeccion": {
    "choice": "derrota",
    "probabilities": {
-    "victoria": 0.0173,
-    "candela": 0.0154,
-    "derrota": 0.9673
+    "victoria": 0.0184,
+    "candela": 0.0486,
+    "derrota": 0.933
    }
   }
  },
