@@ -1,6 +1,6 @@
 {
- "ts": 1798751903370,
- "checked": "2026-12-31T21:18:23Z",
+ "ts": 1798769036072,
+ "checked": "2027-01-01T02:03:56Z",
  "game": null,
  "live": false,
  "source": null,
@@ -16,66 +16,5 @@
    }
   }
  },
- "posiciones": [
-  {
-   "id": 669,
-   "nombre": "Estrellas",
-   "jj": 50,
-   "g": 30,
-   "p": 20,
-   "gb": "-6.0",
-   "racha": "W1",
-   "me": false
-  },
-  {
-   "id": 671,
-   "nombre": "Leones",
-   "jj": 50,
-   "g": 27,
-   "p": 23,
-   "gb": "-3.0",
-   "racha": "L1",
-   "me": true
-  },
-  {
-   "id": 672,
-   "nombre": "Tigres",
-   "jj": 50,
-   "g": 27,
-   "p": 23,
-   "gb": "-3.0",
-   "racha": "W3",
-   "me": false
-  },
-  {
-   "id": 667,
-   "nombre": "Aguilas",
-   "jj": 50,
-   "g": 24,
-   "p": 26,
-   "gb": "-",
-   "racha": "L2",
-   "me": false
-  },
-  {
-   "id": 670,
-   "nombre": "Gigantes",
-   "jj": 50,
-   "g": 22,
-   "p": 28,
-   "gb": "2.0",
-   "racha": "L2",
-   "me": false
-  },
-  {
-   "id": 668,
-   "nombre": "Toros",
-   "jj": 50,
-   "g": 20,
-   "p": 30,
-   "gb": "4.0",
-   "racha": "W2",
-   "me": false
-  }
- ]
+ "posiciones": []
 }
