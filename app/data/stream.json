@@ -1,7 +1,14 @@
 {
- "ts": 1798846274838,
- "checked": "2027-01-01T23:31:14Z",
- "game": null,
+ "ts": 1798861327963,
+ "checked": "2027-01-02T03:42:07Z",
+ "game": {
+  "gamePk": 876313,
+  "status": "Scheduled",
+  "abstract": "Preview",
+  "away": "Leones del Escogido",
+  "home": "Estrellas Orientales",
+  "startTime": "2027-01-02T23:30:00Z"
+ },
  "live": false,
  "source": null,
  "alternates": [],
